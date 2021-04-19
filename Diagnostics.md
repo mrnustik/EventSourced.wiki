@@ -13,9 +13,7 @@ public void ConfigureServices(IServiceCollection services)
                                             o => o.UseSqlServer(Configuration.GetConnectionString("EventStore")))
                                         .UseEntityFrameworkEventStore()
                                         .UseInMemoryProjectionStore()
-                                        .UseEntityFrameworkSnapshotStore()
-                                        .UseEventCountBasedSnapshotStrategy(1)
-                                        .ConfigureDomainObjects())
+                                        .UseEntityFrameworkSnapshotStore())
     services.AddEventSourcedDiagnostics();
     ...
 }
