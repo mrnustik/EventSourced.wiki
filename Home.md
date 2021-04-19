@@ -21,8 +21,8 @@ services.AddEventSourced(options => options.AddEntityFrameworkSupport(o => o.Use
 
 ## Further reading
 
-To learn more about using the Event Sourced library continue to this sections: 
-* Aggregates and events
+To learn more about using the Event Sourced library continue to these sections: 
+* [[Aggregates and events|Aggregates and events]]
 * Projections
 * Snapshots
 * External event connection
