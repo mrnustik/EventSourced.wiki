@@ -26,3 +26,4 @@ To learn more about using the Event Sourced library continue to these sections:
 * [[Projections|Projections]]
 * [[Snapshots|Snapshots]]
 * External event connection
+* [[Diagnostics|Diagnostics]]
