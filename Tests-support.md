@@ -1,0 +1,1 @@
+To make writing tests easier we have added a package `EventSourced.TestsSupport` that contains static helpers to help you create aggregate root instance from the list of serialized events or its serialized state. This can be especially useful in combination with the _EventSourced_ [[Diagnostics|Diagnostics]].
